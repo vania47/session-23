@@ -1,0 +1,144 @@
+/* Variables */
+:root {
+  --primary: #409eaa;
+  --accent: #409eaa;
+  --shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  --card: #fff;
+  --radius: 12px;
+  --muted: #666;
+}
+
+/* Reset básico */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Imagen principal */
+.fullscreen-img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-text {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  animation: textMove 3s ease-in-out infinite alternate;
+  z-index: 2;
+}
+
+.hero-text .title {
+  font-size: clamp(3rem, 10vw, 8rem);
+  font-weight: bold;
+}
+
+.hero-text .subtitle {
+  font-size: clamp(1rem, 3vw, 2.5rem);
+}
+
+/* Animación texto */
+@keyframes textMove {
+  0% { transform: translate(-50%, -50%) scale(1); }
+  100% { transform: translate(-50%, -50%) scale(1.05); }
+}
+
+/* Navbar */
+.custom-navbar {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  background-color: #93c4ff;
+}
+
+.custom-navbar .nav-link {
+  font-size: 1.1rem;
+  padding: 0.75rem 1rem;
+}
+
+.navbar-dark .nav-link {
+  color: #ab1df3;
+  font-weight: 500;
+}
+
+.navbar-dark .nav-link:hover {
+  color: #ffcc00;
+}
+
+.logo {
+  height: 60px;
+  width: auto;
+}
+
+/* Sección beneficios */
+.section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 64px 20px;
+}
+
+.section h1 {
+  font-size: clamp(24px, 3.6vw, 40px);
+  margin-bottom: 16px;
+}
+
+.lead {
+  color: var(--muted);
+  max-width: 70ch;
+}
+
+/* Tarjetas */
+.grid3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 22px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+  margin: 8px 0 6px;
+}
+
+.icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: #fff;
+  box-shadow: var(--shadow);
+}
+
+/* Tablets */
+@media (min-width: 768px) {
+  .grid3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Escritorio */
+@media (min-width: 991px) {
+  .grid3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

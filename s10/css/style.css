@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 10px;
+}
+
+.flex-container {
+    margin-top: 10px;
+    padding: 5px;
+    background-color: lightpink;
+    display: flex;
+    gap: 5px;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.flex-container div {
+    background-color: powderblue;
+    width: 35px;
+    text-align: center;
+    padding: 10px 0;
+}
+
+#div-1 {
+    order: 0;
+}
+
+#div-3 {
+    order: 0;
+}

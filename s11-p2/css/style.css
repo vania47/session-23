@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: cadetblue;
+    padding: 20px;
+}
+
+.title {
+    color: burlywood;
+    text-align: center;
+}
+
+.flex-container {
+    margin: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap
+}
+
+.card {
+    width: 250px;
+}
+
+img {
+    width: 100%;
+}
+
+.content {
+    background-color: mistyrose;
+    padding: 30px 15px;
+}
+
+.content p {
+    margin-top: 10px;
+}
